@@ -131,7 +131,7 @@ Build practical experience with Google Cloud services and cloud infrastructure.
 
 Start with the provider-neutral [Cloud Computing Fundamentals](Fundamentals/README.md) learning path. It covers cloud concepts, service and deployment models, provider comparisons, architecture, compute, storage, networking, IAM, security, monitoring, availability, disaster recovery, and cost management.
 
-The fundamentals section explains each concept before learners move into hands-on exercises in the AWS, Azure, and Google Cloud branches.
+The fundamentals section explains each concept before learners move into hands-on exercises in the AWS, Azure, and Google Cloud branches. The automation lessons currently focus on [Scripting and CLI Automation](Fundamentals/16-Scripting-and-CLI-Automation/README.md), [Monitoring and Event Automation](Fundamentals/17-Monitoring-and-Event-Automation/README.md), and [Cost and Resource Automation](Fundamentals/18-Cost-and-Resource-Automation/README.md).
 
 ---
 
