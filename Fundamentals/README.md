@@ -9,7 +9,7 @@ By completing this section, you should be able to:
 - Explain what cloud computing is and why organizations use it.
 - Distinguish cloud service and deployment models.
 - Describe regions, availability zones, and global infrastructure.
-- Identify core compute, storage, networking, and identity concepts.
+- Identify core compute, storage, and networking concepts.
 - Explain shared responsibility, basic security, monitoring, availability, and cost.
 - Compare equivalent services across AWS, Azure, and Google Cloud.
 
@@ -38,7 +38,7 @@ By completing this section, you should be able to:
 
 ## Recommended study order
 
-Start with topics 01–05 before moving into compute, storage, networking, and IAM. Finish with security, operations, resilience, and cost management. Then study topics 16–18 for automation, followed by topics 19–20 for container and application deployment.
+Start with topics 01–05 before moving into compute, storage, and networking. Finish with security, operations, resilience, and cost management. Then study topics 16–18 for automation, followed by topics 19–20 for container and application deployment.
 
 ## Learning format
 
