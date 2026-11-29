@@ -195,6 +195,8 @@ Labs and projects will be organized around these core topics:
 | Automation | Infrastructure as Code, scripting, and repeatable deployments |
 | Docker and Containers | Images, containers, Dockerfiles, Compose, and registries |
 | Applications | Application components, hosting, deployment, and operations |
+| Code & Coffee | Programming languages, MySQL, and cybersecurity coding exercises |
+| DevOps | Git, GitHub collaboration, CI/CD, Docker, and deployment workflows |
 | Projects | Practical multi-service and cross-platform exercises |
 
 ---
