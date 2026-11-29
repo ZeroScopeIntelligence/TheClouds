@@ -30,7 +30,7 @@ The first learning track covers identity creation, groups, group membership, per
 - [Identity and Access](./Identity-and-Access/README.md)
 - [Security](./Security/README.md)
 - [Monitoring and Logging](./Monitoring-and-Logging/README.md)
-- [Automation](./Automation/README.md)
+- [Automation](./Automation/README.md)\n- [Docker](./Docker/README.md)\n- [Applications](./Applications/README.md)
 - [Projects](./Projects/README.md)
 
 ## Important: Delete Lab Resources and Check Billing
