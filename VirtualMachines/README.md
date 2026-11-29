@@ -23,6 +23,43 @@ Oracle VirtualBox is a cross-platform desktop virtualization platform for runnin
 
 Review the current VirtualBox manual and the separate Extension Pack license before installing optional components.
 
+## Create a Windows Server 2025 VM in VMware Workstation
+
+After installing VMware Workstation on your Windows computer, follow these steps to create a virtual machine for Windows Server 2025.
+
+### Before you begin
+
+1. Download a Windows Server 2025 ISO from a trusted, official source.
+2. Create a folder named `ISO` inside your Windows Documents folder.
+3. Save the Windows Server 2025 ISO in that folder.
+4. Make sure your computer has enough free disk space and memory for the virtual machine. A 200 GB virtual disk is a suggested starting point for this lab, not a universal requirement.
+
+### Create the virtual machine
+
+1. Open **VMware Workstation**.
+2. Select **Create a New Virtual Machine**.
+3. Choose **Typical (recommended)**, then click **Next**.
+4. Select **I will install the operating system later**, then click **Next**.
+5. Under Guest Operating System, select **Microsoft Windows**. Choose the closest available Windows Server version if VMware asks you to select a version.
+6. For the virtual machine name, enter `winserver2025`.
+7. Choose where you want to store the virtual machine files, then click **Next**.
+8. Set the maximum disk size. For this lab, **200 GB** is a suggested starting point. Adjust it to fit your available storage and lab requirements.
+9. Before selecting **Finish**, click **Customize Hardware**.
+
+### Attach the Windows Server ISO
+
+1. In the Hardware settings, select **CD/DVD** or **New CD/DVD**.
+2. Select **Use ISO image file**.
+3. Click **Browse**.
+4. Open your Documents folder, then open the `ISO` folder.
+5. Select the Windows Server 2025 ISO file and confirm the selection.
+6. Review your hardware settings, then click **Close**.
+7. Click **Finish** to create the virtual machine.
+
+Your Windows Server 2025 virtual machine is now configured and the installation ISO is attached. Power on the VM to start the Windows Server setup process. Follow the installer prompts to install the operating system.
+
+> **Resource tip:** The VM's virtual disk size is not the same as RAM. Allocate memory and CPU cores according to your computer's available resources, and leave enough for Windows to run smoothly.
+
 ## Suggested lab use cases
 
 - Build a Windows Server VM for Active Directory Domain Services and DNS practice.
@@ -63,12 +100,12 @@ Choose CPU, memory, and storage allocations based on the host's available resour
              Desktop Host
                   |
           Virtual Hypervisor
-             /         \
-            /           \
+             /         \\
+            /           \\
        DC01 (Server)   CLIENT01
        AD DS / DNS     Windows
-            \           /
-             \         /
+            \\           /
+             \\         /
           Private Lab Network
 ```
 
