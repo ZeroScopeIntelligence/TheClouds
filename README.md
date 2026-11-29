@@ -131,7 +131,7 @@ Build practical experience with Google Cloud services and cloud infrastructure.
 
 Start with the provider-neutral [Cloud Computing Fundamentals](Fundamentals/README.md) learning path. It covers cloud concepts, service and deployment models, provider comparisons, architecture, compute, storage, networking, IAM, security, monitoring, availability, disaster recovery, and cost management.
 
-The fundamentals section explains each concept before learners move into hands-on exercises in the AWS, Azure, and Google Cloud branches. The automation lessons currently focus on [Scripting and CLI Automation](Fundamentals/16-Scripting-and-CLI-Automation/README.md), [Monitoring and Event Automation](Fundamentals/17-Monitoring-and-Event-Automation/README.md), and [Cost and Resource Automation](Fundamentals/18-Cost-and-Resource-Automation/README.md).
+The fundamentals section explains each concept before learners move into hands-on exercises in the AWS, Azure, and Google Cloud branches. It now includes [Scripting and CLI Automation](Fundamentals/16-Scripting-and-CLI-Automation/README.md), [Monitoring and Event Automation](Fundamentals/17-Monitoring-and-Event-Automation/README.md), [Cost and Resource Automation](Fundamentals/18-Cost-and-Resource-Automation/README.md), [Docker and Container Fundamentals](Fundamentals/19-Docker-and-Containers/README.md), and [Application Deployment](Fundamentals/20-Application-Deployment/README.md).
 
 ---
 
@@ -155,7 +155,7 @@ Labs and projects will be organized around these core topics:
 | Identity and Access Management | Users, roles, policies, and permissions |
 | Cloud Security | Secure configurations, access controls, and threat protection |
 | Monitoring and Logging | Metrics, logs, alerts, and auditing |
-| Automation | Infrastructure as Code, scripting, and repeatable deployments |
+| Automation | Infrastructure as Code, scripting, and repeatable deployments |\n| Docker and Containers | Images, containers, Dockerfiles, Compose, and registries |\n| Applications | Application components, hosting, deployment, and operations |
 | Projects | Practical multi-service and cross-platform exercises |
 
 ---
