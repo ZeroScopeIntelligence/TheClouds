@@ -31,11 +31,11 @@ By completing this section, you should be able to:
 | 12 | [Monitoring and Logging](12-Monitoring-and-Logging/README.md) | Metrics, logs, alerts, and audit trails |
 | 13 | [High Availability and Scalability](13-High-Availability/README.md) | Redundancy, scaling, and load balancing |
 | 14 | [Backup and Disaster Recovery](14-Backup-and-Disaster-Recovery/README.md) | Backups, recovery objectives, and continuity |
-| 15 | [Cloud Cost Management](15-Cloud-Cost-Management/README.md) | Pricing, budgets, tagging, and cost optimization |
+| 15 | [Cloud Cost Management](15-Cloud-Cost-Management/README.md) | Pricing, budgets, tagging, and cost optimization |\n| 16 | [Scripting and CLI Automation](16-Scripting-and-CLI-Automation/README.md) | Python, Bash, PowerShell, and cloud CLIs |\n| 17 | [Monitoring and Event Automation](17-Monitoring-and-Event-Automation/README.md) | Alerts, event-driven workflows, and safe remediation |\n| 18 | [Cost and Resource Automation](18-Cost-and-Resource-Automation/README.md) | Budgets, scheduled operations, inventory, and cleanup |
 
 ## Recommended study order
 
-Start with topics 01–05 before moving into compute, storage, networking, and IAM. Finish with security, operations, resilience, and cost management.
+Start with topics 01–05 before moving into compute, storage, networking, and IAM. Finish with security, operations, resilience, and cost management. Then study topics 16–18 to apply scripting, monitoring workflows, and cost-aware resource automation.
 
 ## Learning format
 
