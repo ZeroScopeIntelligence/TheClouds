@@ -6,7 +6,7 @@ Learn to automate AWS administration with command-line tools, scripts, monitorin
 
 | Track | Focus | Planned exercises |
 | --- | --- | --- |
-| [Scripting and CLI Automation](../) | AWS CLI, Python with AWS SDKs, and shell scripting | Verify active identity and region; inventory lab resources; produce a sanitized resource report |
+| Scripting and CLI Automation | AWS CLI, Python with AWS SDKs, and shell scripting | Verify active identity and region; inventory lab resources; produce a sanitized resource report |
 | Monitoring and Event Automation | CloudWatch, EventBridge, notifications, and audit events | Create a low-cost alert; route a test event to a notification; inspect the event history |
 | Cost and Resource Automation | AWS Budgets, Cost Explorer, tags, and safe cleanup | Review a budget; inventory tagged lab resources; build a confirmation-first cleanup plan |
 
