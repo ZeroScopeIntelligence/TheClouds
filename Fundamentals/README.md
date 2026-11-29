@@ -35,7 +35,7 @@ By completing this section, you should be able to:
 
 ## Recommended study order
 
-Start with topics 01–05 before moving into compute, storage, networking, and IAM. Finish with security, operations, resilience, and cost management. Then study topics 16–18 to apply scripting, monitoring workflows, and cost-aware resource automation.
+Start with topics 01–05 before moving into compute, storage, networking, and IAM. Finish with security, operations, resilience, and cost management. Then study topics 16–18 for automation, followed by topics 19–20 for container and application deployment.
 
 ## Learning format
 
