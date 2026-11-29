@@ -27,6 +27,7 @@ The first learning track covers identity creation, groups, group membership, per
 - [Compute](./Compute/README.md)
 - [Storage](./Storage/README.md)
 - [Networking](./Networking/README.md)
+- [Firewall Rules](./Firewall/README.md)
 - [IAM](./IAM/README.md)
 - [Security](./Security/README.md)
 - [Monitoring and Logging](./Monitoring-and-Logging/README.md)
