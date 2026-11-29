@@ -139,7 +139,7 @@ The fundamentals section explains each concept before learners move into hands-o
 
 ### Desktop Virtualization
 
-The [Virtual Machines guide](VirtualMachines/README.md) introduces local desktop hypervisors that can be used to prepare and test lab systems before connecting them to cloud environments. It covers Broadcom VMware Workstation Pro and Oracle VirtualBox, with setup considerations, virtual networking, snapshots, and safe lab practices.
+New to local virtual machines? Start with the [Desktop Virtualization Start Here guide](VirtualMachines/START-HERE.md). It introduces VMware Workstation and VirtualBox and links to the dedicated [VMware Workstation: Windows Server 2025 Lab](VirtualMachines/VMware-Workstation.md). The [Virtual Machines overview](VirtualMachines/README.md) contains the full list of guides, platform information, networking basics, and safe lab practices.
 
 
 Labs and projects will be organized around these core topics:
