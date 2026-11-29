@@ -29,7 +29,7 @@ Always check the current provider pricing page before creating resources. Free t
 
 ## 1. Docker Container Lab
 
-<badge>Free locally</badge>
+**Cost: Free locally**
 
 **Goal:** Learn how to package and run applications in containers.
 
@@ -54,7 +54,7 @@ Always check the current provider pricing page before creating resources. Free t
 
 ## 2. Deploy Your Own Application
 
-<badge>Free locally</badge>
+**Cost: Free locally**
 
 **Goal:** Take an application you created and make it available to users.
 
@@ -79,7 +79,7 @@ Always check the current provider pricing page before creating resources. Free t
 
 ## 3. Deploy Your Own Website
 
-<badge>Free option available</badge>
+**Cost: Free option available**
 
 **Goal:** Publish a website and make it accessible through a public URL.
 
@@ -103,7 +103,7 @@ Always check the current provider pricing page before creating resources. Free t
 
 ## 4. Wazuh SIEM Home Lab
 
-<badge>Free software</badge>
+**Cost: Free software**
 
 **Goal:** Build a security monitoring environment and review events from systems you own or are authorized to monitor.
 
@@ -131,7 +131,7 @@ Official documentation: https://documentation.wazuh.com/
 
 ## 5. AI-Powered Projects
 
-<badge color="warning">Paid API use</badge>
+<badge color="warning">Paid API use**
 
 **Goal:** Build an application that uses an AI model to answer questions, summarize information, or assist with a specific workflow.
 
@@ -163,7 +163,7 @@ Official documentation: https://documentation.wazuh.com/
 
 ## 6. Serverless Function and API
 
-<badge>Free-tier / usage-based</badge>
+**Cost: Free-tier / usage-based**
 
 **Goal:** Create a small API endpoint that runs in response to a request without managing a full-time server.
 
@@ -188,7 +188,7 @@ Official documentation: https://documentation.wazuh.com/
 
 ## 7. Infrastructure as Code
 
-<badge>Free tools; resources may cost</badge>
+**Cost: Free tools; resources may cost**
 
 **Goal:** Define and deploy repeatable infrastructure using configuration files.
 
@@ -213,7 +213,7 @@ Official documentation: https://documentation.wazuh.com/
 
 ## 8. Cloud Monitoring Dashboard
 
-<badge>Free locally</badge>
+**Cost: Free locally**
 
 **Goal:** Collect system metrics and display them in a dashboard.
 
