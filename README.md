@@ -129,7 +129,7 @@ Build practical experience with Google Cloud services and cloud infrastructure.
 
 ## Cloud Fundamentals
 
-Start with the provider-neutral [Cloud Computing Fundamentals](Fundamentals/README.md) learning path. It covers cloud concepts, service and deployment models, provider comparisons, architecture, compute, storage, networking, security, monitoring, availability, disaster recovery, and cost management.
+Start with the provider-neutral [Cloud Computing Fundamentals](Fundamentals/README.md) learning path. It covers cloud concepts, service and deployment models, provider comparisons, architecture, compute, storage, networking, IAM, security, monitoring, availability, disaster recovery, and cost management.
 
 The fundamentals section explains each concept before learners move into hands-on exercises in the AWS, Azure, and Google Cloud branches. It now includes [Scripting and CLI Automation](Fundamentals/16-Scripting-and-CLI-Automation/README.md), [Monitoring and Event Automation](Fundamentals/17-Monitoring-and-Event-Automation/README.md), [Cost and Resource Automation](Fundamentals/18-Cost-and-Resource-Automation/README.md), [Docker and Container Fundamentals](Fundamentals/19-Docker-and-Containers/README.md), and [Application Deployment](Fundamentals/20-Application-Deployment/README.md).
 
@@ -150,7 +150,7 @@ Labs and projects will be organized around these core topics:
 | Compute | Cloud virtual machines, instances, and workloads | 
 | Desktop Virtualization | Local VM platforms using VMware Workstation Pro or Oracle VirtualBox |
 | Storage | Object, block, and file storage |
-| Networking | VPCs, virtual networks, subnets, routing, and firewalls |
+| Networking | VPCs, virtual networks, subnets, routing, and firewalls |\n| Identity and Access Management | Identities, users, groups, roles, policies, MFA, and least privilege |
 | Secure Remote Access (SSH) | SSH keys, Linux VM access, network restrictions, troubleshooting, and cleanup |
 | Cloud Security | Secure configurations, access controls, and threat protection |
 | Monitoring and Logging | Metrics, logs, alerts, and auditing |
