@@ -83,6 +83,10 @@ Choose CPU, memory, and storage allocations based on the host's available resour
 
 This is a conceptual lab layout. Configure IP addressing, DNS, and network isolation according to the chosen hypervisor and the goals of the exercise.
 
+## Next lab: Hybrid identity
+
+After creating a Windows Server VM, continue with the [Azure hybrid identity lab](https://github.com/ZeroScopeIntelligence/TheClouds/blob/azure/Identity-and-Access/Hybrid-Identity/README.md) to build Active Directory Domain Services and connect a dedicated test directory to Microsoft Entra ID using Microsoft Entra Connect Sync.
+
 ## Next steps
 
 After building a local VM environment, continue with the cloud-provider labs in this repository. Local virtual machines are useful for learning operating systems and networking, while AWS, Azure, and Google Cloud labs introduce provider-managed infrastructure and identity services.
