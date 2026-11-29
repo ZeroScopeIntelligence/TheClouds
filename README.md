@@ -13,6 +13,10 @@ The first learning track covers identity creation, groups, group membership, per
 - [Lab 04: Department-based identity directory](./Identity-and-Access/LAB-04-department-directory.md)
 - [Policy and role reference](./Identity-and-Access/POLICY-REFERENCE.md)
 
+## Hybrid Identity: Active Directory and Microsoft Entra ID
+
+- [Lab: Connect VMware Windows Server Active Directory to Microsoft Entra ID](./Identity-and-Access/Hybrid-Identity/README.md) — build a local AD DS domain, join a separate Windows Server VM, and configure Microsoft Entra Connect Sync for a dedicated test tenant.
+
 ## SSH Labs
 
 - [SSH learning path](./SSH/README.md)
