@@ -17,6 +17,7 @@ The first learning track covers identity creation, groups, group membership, per
 
 - [SSH learning path](./SSH/README.md)
 - [Lab 01: Configure secure SSH access to a Linux VM](./SSH/LAB-01-secure-ssh-access.md)
+- [AWS Transfer Family: Generate and register SSH keys](./SSH/TRANSFER-FAMILY-SSH-KEYS.md)
 
 ## Troubleshooting
 
@@ -31,7 +32,9 @@ The first learning track covers identity creation, groups, group membership, per
 - [Identity and Access](./IAM/README.md)
 - [Security](./Security/README.md)
 - [Monitoring and Logging](./Monitoring-and-Logging/README.md)
-- [Automation](./Automation/README.md)\n- [Docker](./Docker/README.md)\n- [Applications](./Applications/README.md)
+- [Automation](./Automation/README.md)
+- [Docker](./Docker/README.md)
+- [Applications](./Applications/README.md)
 - [Projects](./Projects/README.md)
 
 ## Important: Delete Lab Resources and Check Billing
