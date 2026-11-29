@@ -135,6 +135,16 @@ The fundamentals section explains each concept before learners move into hands-o
 
 ---
 
+## Cloud Projects
+
+Explore practical projects that combine cloud computing, application deployment, containers, security monitoring, automation, and AI.
+
+The [Cloud Projects guide](Projects/README.md) includes project descriptions, suggested learning outcomes, and estimated starter costs. Projects include Docker, deploying your own application and website, a Wazuh SIEM home lab, AI-powered applications, serverless APIs, Infrastructure as Code, and cloud monitoring dashboards.
+
+**Cost note:** Some projects can be completed locally using free software, while hosted cloud resources and AI APIs may incur usage-based charges. Review provider pricing, free-tier limits, and cleanup steps before deploying resources.
+
+---
+
 ## Learning Areas
 
 ### Desktop Virtualization
