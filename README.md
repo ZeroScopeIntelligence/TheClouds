@@ -2,7 +2,7 @@
 
 A hands-on cloud learning repository covering **Amazon Web Services (AWS), Microsoft Azure, and Google Cloud Platform (GCP)**. This repository brings all three major cloud platforms together in one place, with practical labs, notes, configurations, and project documentation.
 
-The goal is to build a strong understanding of cloud computing, infrastructure, networking, identity and access management, security, monitoring, and automation across different cloud environments.
+The goal is to build a strong understanding of cloud computing, infrastructure, networking, security, monitoring, and automation across different cloud environments.
 
 ---
 
