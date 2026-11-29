@@ -131,7 +131,7 @@ Official documentation: https://documentation.wazuh.com/
 
 ## 5. AI-Powered Projects
 
-<badge color="warning">Paid API use**
+**Cost: Paid API use**
 
 **Goal:** Build an application that uses an AI model to answer questions, summarize information, or assist with a specific workflow.
 
