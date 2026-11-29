@@ -14,7 +14,8 @@ Hands-on exercises for securely administering Linux virtual machines over SSH in
 
 ## Labs
 
-- [Lab 01: Configure secure SSH access to a Linux VM](./LAB-01-secure-ssh-access.md)
+- [Lab 01: Configure secure SSH access to a Linux VM (EC2)](./LAB-01-secure-ssh-access.md)
+- [AWS Transfer Family: Generate and register SSH keys](./TRANSFER-FAMILY-SSH-KEYS.md)
 
 ## Security baseline
 
@@ -28,4 +29,5 @@ Hands-on exercises for securely administering Linux virtual machines over SSH in
 
 ## Official documentation
 
-https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-linux-inst-ssh.html
+- [Connect to a Linux EC2 instance using SSH](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-linux-inst-ssh.html)
+- [Create SSH keys on macOS, Linux, or Unix for AWS Transfer Family](https://docs.aws.amazon.com/transfer/latest/userguide/macOS-linux-unix-ssh.html)
