@@ -21,15 +21,30 @@ Use NSGs and host-based firewall rules as complementary layers. A host firewall 
 
 Do not perform this exercise on a production or shared system. Incorrect firewall rules can interrupt remote access.
 
-### 1. Check firewall status
+### 1. Update package lists and make sure UFW is installed
+
+Before running any UFW configuration commands, update the package lists and install UFW. On Debian- or Ubuntu-based systems, run:
+
+```bash
+sudo apt update
+sudo apt install ufw
+```
+
+If UFW is already installed, the package manager will report that it is up to date. Verify that the command is available:
+
+```bash
+ufw --version
+```
+
+These `apt` commands apply to Debian- and Ubuntu-based distributions. For other distributions, use the package manager documented by that distribution.
+
+### 2. Check firewall status
 
 ```bash
 sudo ufw status verbose
 ```
 
-If UFW is not installed, consult your Linux distribution's official package instructions before installing it.
-
-### 2. Add required access before enabling UFW
+### 3. Add required access before enabling UFW
 
 Replace the example CIDR with the public IP address you will connect from:
 
@@ -46,7 +61,7 @@ sudo ufw allow 443/tcp
 
 Do not open web ports if the VM does not need them.
 
-### 3. Set defaults and enable the firewall
+### 4. Set defaults and enable the firewall
 
 ```bash
 sudo ufw default deny incoming
@@ -57,7 +72,7 @@ sudo ufw status numbered
 
 Confirm that the SSH allow rule is present before enabling the firewall. Keep a recovery path available in case the connection is interrupted.
 
-### 4. Remove a rule
+### 5. Remove a rule
 
 List numbered rules and delete only the lab rule you intend to remove:
 
