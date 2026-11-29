@@ -27,7 +27,7 @@ Do not perform this exercise on a production or shared system. Incorrect firewal
 ip addr 
 
 ```
-### Or (Requires net-tools to be installed. If it is not installed, run:)
+### Or (Requires net-tools to be installed. If it is not installed, run {sudo apt install net-tools} :)
 ```
 ifconfig 
 ```
