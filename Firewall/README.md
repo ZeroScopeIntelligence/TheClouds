@@ -21,6 +21,17 @@ Use VPC firewall rules and host-based firewall rules as complementary layers. A 
 
 Do not perform this exercise on a production or shared system. Incorrect firewall rules can interrupt remote access.
 
+
+### Before applying firewall rules, identify your Linux machine's IP address using one of the following commands :
+```
+ip addr 
+
+```
+### Or (Requires net-tools to be installed. If it is not installed, run:)
+```
+ifconfig 
+```
+
 ### 1. Check firewall status
 
 ```bash
@@ -34,7 +45,7 @@ If UFW is not installed, consult your Linux distribution's official package inst
 Replace the example CIDR with the public IP address you will connect from:
 
 ```bash
-sudo ufw allow from YOUR_PUBLIC_IP/32 to any port 22 proto tcp
+sudo ufw allow from YOUR_IP/32 to any port 22 proto tcp
 ```
 
 If the lab intentionally hosts a web service, add only the ports required:
