@@ -135,6 +135,34 @@ The fundamentals section explains each concept before learners move into hands-o
 
 ---
 
+
+## Code & Coffee
+
+The [Code & Coffee learning hub](CodeAndCoffee/README.md) connects programming fundamentals, database development, and practical coding projects with cloud learning.
+
+Explore the companion [Code and Coffee repository](https://github.com/ZeroScopeIntelligence/code-and-coffee), which organizes hands-on exercises by language and skill level.
+
+Learning areas include:
+
+- **Programming:** Python, C, Java, and Rust.
+- **Scripting:** PowerShell and practical automation.
+- **Databases:** MySQL fundamentals, SQL queries, relational design, and database security.
+- **Cybersecurity projects:** Safe, authorized coding exercises that reinforce secure development.
+
+Learners can use these projects locally, then apply cloud concepts by deploying suitable applications and services through the provider branches.
+
+## DevOps
+
+The [DevOps learning path](DevOps/README.md) introduces source control, collaboration, automation, CI/CD, containers, and deployment workflows in three progressive routes:
+
+| Level | Learning route | Main focus |
+| --- | --- | --- |
+| Easy | [Git + GitHub Desktop](DevOps/01-Easy-GitHub-Desktop/README.md) | Install Git and GitHub Desktop, clone repositories, edit files, commit, and push using a graphical interface. |
+| Medium | [Git Command Line](DevOps/02-Medium-Git-Commands/README.md) | Learn Git commands, branches, remotes, merges, and conflict resolution in a terminal. |
+| Hard | [Advanced DevOps Workflow](DevOps/03-Hard-DevOps-Workflow/README.md) | Build a professional workflow with pull requests, GitHub Actions, automated tests, Docker, deployment, and rollback concepts. |
+
+**Recommended progression:** Complete the Easy route first, then repeat the same workflow using Git commands in Medium. The Hard route combines those skills into an automated software delivery pipeline.
+
 ## Cloud Projects
 
 Explore practical projects that combine cloud computing, application deployment, containers, security monitoring, automation, and AI.
