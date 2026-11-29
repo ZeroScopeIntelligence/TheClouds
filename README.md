@@ -155,7 +155,9 @@ Labs and projects will be organized around these core topics:
 | Identity and Access Management | Users, roles, policies, and permissions |
 | Cloud Security | Secure configurations, access controls, and threat protection |
 | Monitoring and Logging | Metrics, logs, alerts, and auditing |
-| Automation | Infrastructure as Code, scripting, and repeatable deployments |\n| Docker and Containers | Images, containers, Dockerfiles, Compose, and registries |\n| Applications | Application components, hosting, deployment, and operations |
+| Automation | Infrastructure as Code, scripting, and repeatable deployments |
+| Docker and Containers | Images, containers, Dockerfiles, Compose, and registries |
+| Applications | Application components, hosting, deployment, and operations |
 | Projects | Practical multi-service and cross-platform exercises |
 
 ---
