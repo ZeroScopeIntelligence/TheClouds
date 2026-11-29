@@ -29,10 +29,13 @@ After installing VMware Workstation on your Windows computer, follow these steps
 
 ### Before you begin
 
-1. Download a Windows Server 2025 ISO from a trusted, official source.
-2. Create a folder named `ISO` inside your Windows Documents folder.
-3. Save the Windows Server 2025 ISO in that folder.
-4. Make sure your computer has enough free disk space and memory for the virtual machine. A 200 GB virtual disk is a suggested starting point for this lab, not a universal requirement.
+1. Download the Windows Server 2025 evaluation ISO from the [Microsoft Evaluation Center](https://www.microsoft.com/en-us/evalcenter/download-windows-server-2025).
+2. On the download page, select the **English (United States) ISO download (64-bit edition)**, or choose another available language if preferred. Follow Microsoft's registration and download steps.
+3. Create a folder named `ISO` inside your Windows Documents folder.
+4. Save the downloaded Windows Server 2025 ISO in that folder.
+5. Make sure your computer has enough free disk space and memory for the virtual machine. A 200 GB virtual disk is a suggested starting point for this lab, not a universal requirement.
+
+> **Evaluation edition:** Microsoft's Evaluation Center states that this evaluation expires after 180 days. It also says evaluation versions must be activated over the internet within the first 10 days after installation to avoid automatic shutdowns. Review Microsoft's current evaluation terms and instructions before using it.
 
 ### Create the virtual machine
 
