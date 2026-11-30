@@ -2,6 +2,10 @@
 
 Hands-on cloud learning for Microsoft Azure, part of ZeroScope Solutions Cloud Labs.
 
+## Fundamentals
+
+Start with the [Microsoft Azure Fundamentals](./Fundamentals/README.md) guide to understand the purpose of the platform's core services, infrastructure, networking, identity, security, monitoring, automation, and cost-management tools before completing hands-on labs.
+
 ## Start Here: Identity and Access Management
 
 The first learning track covers identity creation, groups, group membership, permission assignment, access testing, and cleanup.
