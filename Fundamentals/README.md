@@ -35,6 +35,8 @@ By completing this section, you should be able to:
 | 16 | [Scripting and CLI Automation](16-Scripting-and-CLI-Automation/README.md) | Python, Bash, PowerShell, and cloud CLIs |
 | 17 | [Monitoring and Event Automation](17-Monitoring-and-Event-Automation/README.md) | Alerts, event-driven workflows, and safe remediation |
 | 18 | [Cost and Resource Automation](18-Cost-and-Resource-Automation/README.md) | Budgets, scheduled operations, inventory, and cleanup |
+| 19 | [Docker and Container Fundamentals](19-Docker-and-Containers/README.md) | Images, containers, registries, and container workflows |
+| 20 | [Application Deployment](20-Application-Deployment/README.md) | Application hosting, configuration, release, and deployment basics |
 
 ## Recommended study order
 
