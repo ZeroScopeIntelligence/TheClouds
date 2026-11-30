@@ -227,14 +227,20 @@ Each cloud platform has its own branch, keeping its labs, notes, and projects or
 
 ```text
 TheClouds/
-├── main
-│   ├── README.md
-│   ├── LAB-CLEANUP-GUIDE.md
-│   └── VirtualMachines/
-│       └── README.md
-├── aws
-├── azure
-└── google-cloud
+├── main/                         # Cloud computing fundamentals and learning hub
+│   ├── README.md                 # Cloud computing overview and learning paths
+│   ├── Fundamentals/             # Provider-neutral cloud concepts
+│   ├── DevOps/                   # Git, CI/CD, containers, and deployment
+│   ├── CodeAndCoffee/            # Programming and development learning hub
+│   ├── Projects/                 # Practical cloud projects and cost guidance
+│   ├── VirtualMachines/          # Local virtualization guides
+│   └── LAB-CLEANUP-GUIDE.md
+├── aws/                          # AWS fundamentals and hands-on labs
+│   └── Fundamentals/
+├── azure/                        # Azure fundamentals and hands-on labs
+│   └── Fundamentals/
+└── google-cloud/                 # Google Cloud fundamentals and hands-on labs
+    └── Fundamentals/
 ```
 
 Each lab should include its objective, prerequisites, setup steps, implementation, validation, cleanup instructions, and lessons learned. The AWS, Azure, and Google Cloud branches each include a dedicated SSH learning path for securely accessing Linux virtual machines.
