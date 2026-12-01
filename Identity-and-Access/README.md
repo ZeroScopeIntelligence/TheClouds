@@ -8,6 +8,26 @@ Learn how identities are created, organized into groups, assigned permissions, a
 
 Microsoft Entra ID manages users and security groups. Azure RBAC assigns resource roles to groups at a defined scope. Group members inherit the resource access. Entra directory roles are separate from Azure resource RBAC roles.
 
+## Quick Start: Create Your First Azure IAM User
+
+Start in the Azure portal and create a Microsoft Entra ID user before moving on to groups and permissions.
+
+1. Open [https://portal.azure.com/](https://portal.azure.com/) and sign in to your authorized lab tenant.
+2. Select the **Search** bar at the top of the portal and search for **Users**.
+3. Open **Users** under **Microsoft Entra ID**.
+4. Select **New user**, then choose **Create new user**.
+5. Enter a unique **User principal name** (username) and select your tenant's verified domain.
+6. Enter the user's **Display name** (full name). Complete any required first-name and last-name fields.
+7. Complete the required account and password settings. Use a unique initial password that meets the tenant's requirements and the repository's minimum 12-character / one-special-character standard. Do not save passwords in GitHub or lab notes.
+8. Select **Review + create**, verify the details, then select **Create**.
+9. Open the new user record to confirm it exists. Continue to Lab 01 to create security groups and add the user to the appropriate group.
+
+**You have created your first Microsoft Entra ID user.** This creates an identity only; it does not automatically grant access to Azure subscriptions or resources. Add only the group membership and permissions needed for the lab.
+
+For the full walkthrough, sample user directory, group creation, membership, validation, and cleanup, follow [Lab 01: Create users, groups, and membership](./LAB-01-users-and-groups.md).
+
+---
+
 ## Lab Sequence
 
 | Lab | Topic | Status |
