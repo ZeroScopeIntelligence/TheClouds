@@ -14,14 +14,14 @@ Verify that group membership and the assigned policies or roles produce the inte
 
 1. Sign out of the administrator session.
 2. Sign in as the read-only test identity created in Lab 01.
-3. Open the dedicated lab resource environment and confirm that permitted read-only information is visible.
+3. In the Azure portal, use the top **Search** bar to find the dedicated lab resource group. Open it and confirm that permitted read-only information is visible.
 4. Confirm that a modification operation is denied. Do not attempt destructive changes.
 5. Sign out and sign in as the storage test identity.
-6. Open the dedicated test storage resource.
+6. In the Azure portal, use the top **Search** bar to find **Storage accounts**, then open the dedicated test storage account.
 7. Upload and download a harmless text file to validate the granted object or blob permissions.
 8. Test only the expected boundaries. Do not delete data unless the lab specifically requires a disposable test object and the role permits it.
 9. Return to the administrator session.
-10. Review the group memberships and policy or role assignments. Confirm permissions are granted to the groups rather than directly to users.
+10. Review the group memberships and Azure RBAC role assignments. Confirm permissions are granted to the groups rather than directly to users.
 
 ## Audit Checklist
 
@@ -34,7 +34,7 @@ Verify that group membership and the assigned policies or roles produce the inte
 
 ## Cleanup
 
-1. Remove temporary policy attachments or role assignments.
+1. Remove temporary Azure RBAC role assignments.
 2. Remove test users from groups.
 3. Delete test users and groups only if they were created for this exercise and are not used elsewhere.
 4. Delete test storage resources only if they were created exclusively for this lab and contain no needed data.
