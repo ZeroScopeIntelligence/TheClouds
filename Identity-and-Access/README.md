@@ -24,6 +24,23 @@ Start in the Azure portal and create a Microsoft Entra ID user before moving on 
 
 **You have created your first Microsoft Entra ID user.** This creates an identity only; it does not automatically grant access to Azure subscriptions or resources. Add only the group membership and permissions needed for the lab.
 
+## Quick Start: Create Your First Azure IAM Security Group
+
+After creating your first user, create a security group to organize users before assigning any resource permissions.
+
+1. Open [https://portal.azure.com/](https://portal.azure.com/) and sign in to your authorized lab tenant.
+2. Select the **Search** bar at the top of the portal and search for **Groups**.
+3. Open **Groups** under **Microsoft Entra ID**.
+4. Select **New group**.
+5. Set **Group type** to **Security**.
+6. Enter a clear **Group name**, such as `Resource Readers`. Add a description if the form provides that field.
+7. Set **Membership type** to **Assigned** for this beginner lab.
+8. Leave owners and members empty for now, or add your lab user if you are ready to practice membership.
+9. Select **Create**. Open the group and confirm its name and settings.
+10. To add users later, open the group, select **Members**, choose **Add members**, select the user, and confirm the selection.
+
+**You have created your first Microsoft Entra ID security group.** A group organizes identities; it does not automatically grant access to Azure subscriptions or resources. Resource access is assigned separately through Azure RBAC at an appropriate scope.
+
 For the full walkthrough, sample user directory, group creation, membership, validation, and cleanup, follow [Lab 01: Create users, groups, and membership](./LAB-01-users-and-groups.md).
 
 ---
