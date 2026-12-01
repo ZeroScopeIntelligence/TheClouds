@@ -25,8 +25,20 @@ Visit the [Code and Coffee repository](https://github.com/ZeroScopeIntelligence/
 3. Build a small command-line application.
 4. Add persistent storage with MySQL when the project needs a database.
 5. Use Git to track changes and GitHub to publish the project.
-6. Follow the [DevOps learning path](../DevOps/README.md) to learn collaboration and automated delivery.
+6. Follow the **DevOps track below** to learn Git, GitHub collaboration, CI/CD, containers, and automated delivery.
 7. When appropriate, deploy the application using the AWS, Azure, or Google Cloud learning branches.
+
+## DevOps Learning Track
+
+DevOps is part of the Code & Coffee development workflow: learners write code, manage it with Git, collaborate through GitHub, and gradually automate testing and delivery. The lessons are maintained in the dedicated [DevOps folder](../DevOps/README.md).
+
+| Level | Learning route | What you'll practice |
+| --- | --- | --- |
+| Beginner (Easy) | [Git + GitHub Desktop](../DevOps/01-Easy-GitHub-Desktop/README.md) | Download Git and GitHub Desktop, clone a repository, edit files, commit changes, and push updates using a graphical interface. |
+| Intermediate (Medium) | [Git command line](../DevOps/02-Medium-Git-Commands/README.md) | Use terminal commands for status, add, commit, push, pull, branches, remotes, merges, and resolving conflicts. |
+| Advanced (Hard) | [Advanced DevOps workflow](../DevOps/03-Hard-DevOps-Workflow/README.md) | Work with pull requests, GitHub Actions, automated tests, Docker, deployment workflows, and rollback concepts. |
+
+**Recommended progression:** Start with GitHub Desktop to understand the workflow visually. Repeat the same tasks with Git commands, then move to automated testing and delivery. Practice in your own repository or a dedicated branch, and never commit passwords, API keys, or tokens.
 
 ## MySQL Lab Topics
 
