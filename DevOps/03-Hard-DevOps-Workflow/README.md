@@ -80,7 +80,9 @@ Do not bake secrets into Docker images. Use environment variables or an approved
 
 ## 5. Plan deployment environments
 
-Use separate development, staging, and production environments. Start with a local or disposable test environment. Before a deployment, define:
+Use separate development, staging, and production environments. Start with a local or disposable test environment. A custom domain is optional: use the temporary URL supplied by your hosting platform while learning, and register a domain only if you want a stable public address. If you choose to register one, compare [Cloudflare Registrar](https://www.cloudflare.com/products/registrar/) and [Namecheap](https://www.namecheap.com/domains/), including renewal costs and account requirements. Configure DNS using the host's documented records, and use an account owner or parent/guardian where required.
+
+Before a deployment, define:
 
 - Required configuration and secret references.
 - Health checks and smoke tests.
@@ -110,10 +112,11 @@ Create a small application from Code & Coffee and complete this workflow:
 3. Open a pull request.
 4. Run CI checks with GitHub Actions.
 5. Build a Docker image.
-6. Deploy to a disposable test environment.
-7. Run a smoke test.
-8. Document a rollback plan.
-9. Remove lab resources and verify cleanup.
+6. Deploy to a disposable test environment using its temporary URL, or connect a custom domain if you have registered one.
+7. Configure and verify the required DNS records when using a custom domain.
+8. Run a smoke test.
+9. Document a rollback plan.
+10. Remove lab resources and verify cleanup.
 
 ## Completion Checklist
 
