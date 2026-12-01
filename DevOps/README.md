@@ -27,6 +27,17 @@ Use official downloads and documentation:
 - [GitHub Actions](https://docs.github.com/actions)
 - [Docker](https://docs.docker.com/)
 
+## Custom Domain for a Public Deployment (Optional)
+
+A registered domain is useful when you want to publish a website or application at a memorable address, but it is **not a prerequisite** for learning Git, GitHub, CI/CD, Docker, or deploying to a temporary provider URL.
+
+If your project needs its own domain, you can compare registration options such as:
+
+- [Cloudflare Registrar](https://www.cloudflare.com/products/registrar/) — domain registration with Cloudflare DNS services.
+- [Namecheap](https://www.namecheap.com/domains/) — domain search and registration with DNS management options.
+
+Before registering, check that the name is available, compare the initial and renewal prices, review privacy and DNS features, and confirm the registrar's account and age requirements. Domains normally require renewal to remain registered. Use an account owner or parent/guardian where required. After registration, configure DNS records according to your hosting provider's instructions; do not change nameservers or records blindly. Never publish account credentials or private information in the repository.
+
 ## Practice Repository
 
 Use a personal practice repository or a dedicated branch. Start with a small project from [Code & Coffee](../CodeAndCoffee/README.md). Do not practice by force-pushing to shared branches or committing secrets.
