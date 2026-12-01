@@ -40,6 +40,8 @@ DevOps is part of the Code & Coffee development workflow: learners write code, m
 
 **Recommended progression:** Start with GitHub Desktop to understand the workflow visually. Repeat the same tasks with Git commands, then move to automated testing and delivery. Practice in your own repository or a dedicated branch, and never commit passwords, API keys, or tokens.
 
+For the optional public website deployment project, you can register a custom domain through [Cloudflare Registrar](https://www.cloudflare.com/products/registrar/) or [Namecheap](https://www.namecheap.com/domains/). A domain is **not required** for beginner coding, Git, or local DevOps exercises; it is useful when you want to publish a website under your own domain. Check availability, current registration and renewal prices, DNS features, and account requirements before purchasing. Domain registration is typically a recurring expense, not a one-time purchase. Follow the registrar's age and account rules and involve the account owner or parent/guardian where required.
+
 ## MySQL Lab Topics
 
 The MySQL learning track should progress through:
