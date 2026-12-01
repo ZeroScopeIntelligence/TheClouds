@@ -2,6 +2,28 @@
 
 Hands-on cloud learning for Microsoft Azure, part of ZeroScope Solutions Cloud Labs.
 
+## Start Here: Prepare Your Azure Lab Account
+
+Before starting the labs, set up a separate account for learning and testing. Keeping lab activity separate from your everyday personal account helps you organize access, notifications, and cloud resources.
+
+1. Create a **new Outlook.com email address** to use for your Azure lab activities. Visit [Outlook.com](https://outlook.live.com/) and select **Create free account**.
+2. Use this dedicated email address when signing up for and managing your Azure lab environment. Keep access to the inbox because Azure may send verification messages, budget alerts, and service notifications.
+3. Go to the [Azure portal](https://portal.azure.com/) and sign in or begin setting up your Azure account and subscription.
+4. Review the subscription, billing details, and any free-trial or credit terms before creating resources. Availability and eligibility for free offers vary.
+5. Enable multifactor authentication (MFA), use a strong unique password, and keep recovery information secure.
+
+**Important:** A separate Outlook email address does not make Azure free, create a spending limit, or prevent charges. Use only an account you are authorized to manage, and monitor costs throughout your labs.
+
+## First Task: Set a Monthly Azure Budget
+
+Before deploying lab resources, create a small monthly budget so you can receive cost notifications.
+
+- [Create a $5 monthly budget and configure email notifications](./Budget/README.md)
+
+The budget guide walks through searching for **Budgets**, selecting **Add budget**, entering a unique name, choosing **Monthly**, setting the amount to **$5**, adding an email recipient, and selecting **Create**.
+
+**Budget reminder:** An Azure budget is a monitoring and notification tool. It does not automatically stop resources or cap your bill. Check the Cost Management page regularly.
+
 ## Fundamentals
 
 Start with the [Microsoft Azure Fundamentals](./Fundamentals/README.md) guide to understand the purpose of the platform's core services, infrastructure, networking, identity, security, monitoring, automation, and cost-management tools before completing hands-on labs.
@@ -26,10 +48,6 @@ The first learning track covers identity creation, groups, group membership, per
 - [SSH learning path](./SSH/README.md)
 - [Lab 01: Configure secure SSH access to a Linux VM](./SSH/LAB-01-secure-ssh-access.md)
 
-## Azure Budget and Cost Management
-
-- [Create a $5 monthly budget and configure email notifications](./Budget/README.md)
-
 ## Troubleshooting
 
 - [Troubleshooting: permissions, credentials, and access](./Troubleshooting/README.md)
@@ -43,7 +61,9 @@ The first learning track covers identity creation, groups, group membership, per
 - [Identity and Access](./Identity-and-Access/README.md)
 - [Security](./Security/README.md)
 - [Monitoring and Logging](./Monitoring-and-Logging/README.md)
-- [Automation](./Automation/README.md)\n- [Docker](./Docker/README.md)\n- [Applications](./Applications/README.md)
+- [Automation](./Automation/README.md)
+- [Docker](./Docker/README.md)
+- [Applications](./Applications/README.md)
 - [Projects](./Projects/README.md)
 
 ## Important: Delete Lab Resources and Check Billing
