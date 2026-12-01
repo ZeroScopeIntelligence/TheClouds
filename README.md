@@ -168,6 +168,29 @@ The DevOps track is part of the Code & Coffee curriculum and is organized into b
 
 Learners can use these projects locally, track changes with Git, automate testing and delivery, then apply cloud concepts by deploying suitable applications and services through the provider branches.
 
+## Optional: Purchase Your Own Domain
+
+You can purchase your own domain name for a personal website, portfolio, or cloud deployment. This is optional—learners can complete the coding, Git, Docker, and deployment labs using a free hosting URL before deciding to register a domain.
+
+Domain registration providers to explore:
+
+- [Cloudflare Registrar](https://www.cloudflare.com/products/registrar/) — domain registration with DNS management.
+- [Namecheap](https://www.namecheap.com/domains/) — domain search and registration.
+
+### Getting Started
+
+1. Think of a short domain name that is easy to remember and represents your website or project.
+2. Search for the name using a registrar and check available extensions (such as `.com`, `.net`, or `.dev`).
+3. Compare the first-year price with the renewal price, plus any applicable taxes or add-on fees. Check the registrar's renewal and transfer terms before purchasing.
+4. Complete registration only with the account owner's permission and in accordance with the provider's age and account requirements. A parent or guardian may need to manage the purchase.
+5. After registering, use the DNS instructions from your hosting provider to connect the domain to your deployed website. Verify the records before changing existing DNS settings.
+
+**Important:** A domain is a recurring registration, not a one-time purchase. Keep renewal reminders enabled and protect the registrar account with a unique password and multi-factor authentication. Never publish registrar login details, recovery codes, or DNS/API tokens in GitHub.
+
+See the [DevOps custom-domain guide](DevOps/README.md) for how a domain fits into the deployment learning path.
+
+---
+
 ## Cloud Projects
 
 Explore practical projects that combine cloud computing, application deployment, containers, security monitoring, automation, and AI.
