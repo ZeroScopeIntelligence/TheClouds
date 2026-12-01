@@ -26,6 +26,10 @@ The first learning track covers identity creation, groups, group membership, per
 - [SSH learning path](./SSH/README.md)
 - [Lab 01: Configure secure SSH access to a Linux VM](./SSH/LAB-01-secure-ssh-access.md)
 
+## Azure Budget and Cost Management
+
+- [Create a $5 monthly budget and configure email notifications](./Budget/README.md)
+
 ## Troubleshooting
 
 - [Troubleshooting: permissions, credentials, and access](./Troubleshooting/README.md)
