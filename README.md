@@ -6,6 +6,20 @@ The goal is to build a strong understanding of cloud computing, infrastructure, 
 
 ---
 
+## Start Here: Set Up Your First Virtual Machine
+
+Before moving into AWS, Azure, or Google Cloud labs, you can begin by setting up a virtual machine locally on your computer. This gives you a place to learn operating systems, server administration, and networking fundamentals.
+
+- [Desktop Virtualization: Start Here](VirtualMachines/START-HERE.md) — choose VMware Workstation or Oracle VirtualBox and prepare your installation media.
+- [Virtual Machines learning area](VirtualMachines/README.md) — explore virtualization concepts, platforms, networking, and lab practices.
+- [VMware Workstation: Windows Server 2025 Lab](VirtualMachines/VMware-Workstation.md) — follow the guided setup for your first Windows Server virtual machine.
+
+**Recommended first step:** Open the Start Here guide, check your computer's available resources, and choose a virtualization platform before downloading an operating system ISO.
+
+**Cost and safety:** VMware Workstation Pro and VirtualBox have their own current licensing and usage terms. Check those before installation. A local VM may avoid cloud compute charges, but it still uses your computer's storage, memory, and processing power. Keep test systems isolated from production or shared networks.
+
+---
+
 ## What Is Cloud Computing?
 
 Cloud computing is the delivery of computing resources and technology services over the internet. Instead of purchasing and maintaining all the physical hardware yourself, you can use resources provided by a cloud provider, such as servers, storage, databases, networking, and software, when you need them.
@@ -174,11 +188,6 @@ The [Cloud Projects guide](Projects/README.md) includes project descriptions, su
 ---
 
 ## Learning Areas
-
-### Desktop Virtualization
-
-New to local virtual machines? Start with the [Desktop Virtualization Start Here guide](VirtualMachines/START-HERE.md). It introduces VMware Workstation and VirtualBox and links to the dedicated [VMware Workstation: Windows Server 2025 Lab](VirtualMachines/VMware-Workstation.md). The [Virtual Machines overview](VirtualMachines/README.md) contains the full list of guides, platform information, networking basics, and safe lab practices.
-
 
 Labs and projects will be organized around these core topics:
 
