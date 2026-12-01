@@ -41,23 +41,24 @@ Group display names can contain spaces. For this lab, use readable names such as
 4. Create `Resource Readers`.
 5. Repeat for `Storage Contributors`.
 
-## Alternative: Create a User Using the Entra Admin Center Search Bar
+## Quick Start: Create Your First User in the Azure Portal
 
-You can also start user creation from the admin center's search bar. In the current portal navigation, users and groups are found under **Entra ID**. The exact labels can vary slightly as Microsoft updates the portal.
+This walkthrough uses the main Azure portal at [https://portal.azure.com/](https://portal.azure.com/). You will create a cloud-only Microsoft Entra ID user.
 
-1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com/) with an authorized account.
-2. Use the portal **Search** bar to search for **Users** and open **Entra ID → Users**.
-3. Select **Add user**, then choose **Create new user**.
-4. In **User principal name**, enter the user's unique username (for example, `obennett`) and select your tenant's verified domain. This is the user's sign-in name.
-5. Edit the **Display name** so it shows the person's full name (for example, Olivia Bennett).
-6. Continue to the password section. Generate a unique initial password for this user that is at least **12 characters** and contains at least **one special character**, while meeting any stronger tenant requirements. Do not reuse a password from another account or put it in this repository. Deliver it securely and select the option to require the user to change the password at next sign-in when available.
-7. Select **Next: Properties** (or the equivalent next step). Enter the user's **First name** and **Last name**.
-8. Under **Job information**, enter the user's job title. Add department details if the lab or tenant uses them.
-9. Continue to **Assignments**. Add the user to the correct department security group that you created earlier (for example, an HR user to `HR Readers` or `HR Staff`). Do not assign extra directory roles or Azure resource permissions unless a later lab specifically requires them.
-10. Select **Next: Review + create**, check the username, display name, first and last name, job title, and group membership, then select **Create**.
-11. Open the new user record and verify the account and group membership. Repeat the process for each fictional employee, using a different username and unique initial password for every account.
+1. Sign in to the [Azure portal](https://portal.azure.com/) using an authorized account in your dedicated lab tenant.
+2. Select the **Search** bar at the top of the portal.
+3. Search for **Users**, then open **Users** under **Microsoft Entra ID**.
+4. Select **New user**, then choose **Create new user**.
+5. In **User principal name**, enter the username you want the user to sign in with (for example, `obennett`) and select your tenant's verified domain.
+6. In **Display name**, enter the user's full name (for example, **Olivia Bennett**). If the form shows separate **First name** and **Last name** fields, fill those in too.
+7. Complete the required password and account options. Use a unique initial password that meets your tenant's requirements and this repository's minimum 12-character / one-special-character standard. Do not reuse passwords or save them in GitHub. Deliver the initial password securely and require a password change at first sign-in when that option is available.
+8. Select **Review + create**.
+9. Review the username, verified domain, display name, and other details. When everything is correct, select **Create** to create the user.
+10. Open the new user under **Users** to confirm the account was created. Add the user to the appropriate security group as described in the group-membership steps below.
 
-**Important:** The password is an initial sign-in credential, not a shared team password. Give it to the intended user through an approved secure method. The user should set their own password at first sign-in if the tenant supports that workflow.
+**You have now created your first Microsoft Entra ID user.** Repeat these steps for each fictional test user, using a unique username and password for every account. Portal labels can change slightly as Microsoft updates Azure.
+
+**Important:** Creating a user does not automatically grant access to Azure subscriptions or resources. Add only the required group membership, directory roles, or Azure RBAC assignments in the later labs. Do not grant administrator permissions by default.
 
 ## Steps: Create Users
 
