@@ -41,7 +41,7 @@ After creating your first user, create a security group to organize users before
 
 **You have created your first Microsoft Entra ID security group.** A group organizes identities; it does not automatically grant access to Azure subscriptions or resources. Resource access is assigned separately through Azure RBAC at an appropriate scope.
 
-For the full walkthrough, sample user directory, group creation, membership, validation, and cleanup, follow [Lab 01: Create users, groups, and membership](./LAB-01-users-and-groups.md).
+Use the same Azure portal top-search workflow throughout this section: search for **Users** to create accounts, then search for **Groups** to create security groups and manage membership. For the full walkthrough, sample user directory, group creation, membership, validation, and cleanup, follow [Lab 01: Create users, groups, and membership](./LAB-01-users-and-groups.md).
 
 ---
 
@@ -58,8 +58,8 @@ For the full walkthrough, sample user directory, group creation, membership, val
 
 | Group | Permission | Scope |
 | --- | --- | --- |
-| Resource-Readers | Reader | Dedicated lab resource group |
-| Storage-Contributors | Storage Blob Data Contributor | Dedicated test storage resource |
+| `Resource Readers` | `Reader` | Dedicated lab resource group |
+| `Storage Contributors` | `Storage Blob Data Contributor` | Dedicated test storage resource |
 
 ## Troubleshooting
 
