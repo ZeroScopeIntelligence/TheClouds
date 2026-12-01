@@ -31,15 +31,28 @@ These are standard human user identities, not service principals or managed iden
 ## Prerequisites
 An authorized Entra tenant, permission to create users and groups, and permission to assign Azure RBAC roles in Lab 02. Use a dedicated non-production tenant where possible.
 
+## Quick Start: Create Your First Security Group in the Azure Portal
+
+This walkthrough uses the main Azure portal at [https://portal.azure.com/](https://portal.azure.com/). You will create a Microsoft Entra ID security group.
+
+1. Sign in to the [Azure portal](https://portal.azure.com/) using an authorized account in your dedicated lab tenant.
+2. Select the **Search** bar at the top of the portal.
+3. Search for **Groups**, then open **Groups** under **Microsoft Entra ID**.
+4. Select **New group**.
+5. Set **Group type** to **Security**.
+6. Enter a readable **Group name**, such as **Resource Readers**. Group names can contain spaces.
+7. Add a short description if the form provides one, such as `Read-only access for the lab resource group`.
+8. Set **Membership type** to **Assigned**. This lets you choose members manually for this beginner exercise.
+9. You can leave **Owners** and **Members** empty and add them after creation, or select the appropriate lab users if you have already created them.
+10. Select **Create**. Open the group from the Groups list and confirm it was created.
+
+**You have now created your first Microsoft Entra ID security group.** Repeat these steps for `Storage Contributors` and any other groups required by the sample directory. Creating a group only organizes identities; it does not grant Azure resource access. Azure RBAC role assignments are configured separately in Lab 02.
+
+To add users after creating the group, open **Groups → All groups → [your group] → Members → Add members**, select the intended user accounts, and confirm. Verify the members appear in the group's member list.
+
 ## Steps: Create Groups
 
-Group display names can contain spaces. For this lab, use readable names such as `Resource Readers`, `Storage Contributors`, `HR Staff`, and `IT Department` rather than joining words with hyphens. In the Entra admin center, select **Entra ID** in the left navigation, then **Groups → All groups → New group**.
-
-1. Open [Microsoft Entra admin center](https://entra.microsoft.com/).
-2. Navigate to **Entra ID → Groups → All groups → New group**.
-3. Set group type to **Security** and membership type to **Assigned**.
-4. Create `Resource Readers`.
-5. Repeat for `Storage Contributors`.
+Use clear, purpose-based names such as `Resource Readers`, `Storage Contributors`, `HR Staff`, and `IT Department`. For this lab, use **Security** as the group type and **Assigned** as the membership type.
 
 ## Quick Start: Create Your First User in the Azure Portal
 
