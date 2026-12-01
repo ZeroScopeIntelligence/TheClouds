@@ -52,7 +52,17 @@ To add users after creating the group, open **Groups → All groups → [your gr
 
 ## Steps: Create Groups
 
-Use clear, purpose-based names such as `Resource Readers`, `Storage Contributors`, `HR Staff`, and `IT Department`. For this lab, use **Security** as the group type and **Assigned** as the membership type.
+Use the same Azure portal search workflow for every group:
+
+1. Open [Azure portal](https://portal.azure.com/) and sign in to your authorized lab tenant.
+2. Select the top **Search** bar and search for **Groups**.
+3. Open **Groups** under **Microsoft Entra ID**, then select **New group**.
+4. Set **Group type** to **Security**.
+5. Enter the group **Name** using the exact names in the directory below. Use **Assigned** for **Membership type**.
+6. If the form includes **Owners** or **Members**, add only the intended lab accounts. You can also create the group first and add members afterward.
+7. Select **Create**, then open the group and verify it appears in the list.
+
+Create `Resource Readers` and `Storage Contributors` for the first exercise. For the expanded directory, create each distinct group name shown in the roster. Group display names may contain spaces; keep spelling and spacing consistent across labs.
 
 ## Quick Start: Create Your First User in the Azure Portal
 
@@ -75,11 +85,13 @@ This walkthrough uses the main Azure portal at [https://portal.azure.com/](https
 
 ## Steps: Create Users
 
-1. Navigate to **Entra ID → Users → All users → New user → Create new user**.
-2. Create James Wilson (`jwilson`), Emily Carter (`ecarter`), Michael Rodriguez (`mrodriguez`), and Sophia Martinez (`smartinez`). Set their display names and use sign-in names under your tenant's verified domain.
-3. Follow tenant password and sign-in requirements. Never place passwords in this repository.
-4. Open **Entra ID → Groups → All groups → Resource Readers → Members → Add members** and add James Wilson and Emily Carter.
-5. Open **Entra ID → Groups → All groups → Storage Contributors → Members → Add members** and add Michael Rodriguez and Sophia Martinez.
+1. Open [Azure portal](https://portal.azure.com/) and use the top **Search** bar to find **Users** under **Microsoft Entra ID**.
+2. Select **New user → Create new user**.
+3. Create James Wilson (`jwilson`), Emily Carter (`ecarter`), Michael Rodriguez (`mrodriguez`), and Sophia Martinez (`smartinez`). Enter each display name and a unique user principal name under your tenant's verified domain.
+4. Complete the required account settings, select **Review + create**, verify the details, and select **Create**. Follow tenant password requirements; never place passwords in this repository.
+5. Use the top **Search** bar to find **Groups** under **Microsoft Entra ID**. Open **Resource Readers → Members → Add members** and add James Wilson and Emily Carter.
+6. Open **Storage Contributors → Members → Add members** and add Michael Rodriguez and Sophia Martinez.
+7. Confirm both users appear in the correct group. If a user does not appear in the picker immediately, refresh the page and verify the user was created in the same tenant.
 
 ## Validation
 Open each group and verify it contains the two intended members. No Azure resource role is assigned in this lab; that occurs in Lab 02.
