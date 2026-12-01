@@ -161,21 +161,12 @@ Learning areas include:
 - **Programming:** Python, C, Java, and Rust.
 - **Scripting:** PowerShell and practical automation.
 - **Databases:** MySQL fundamentals, SQL queries, relational design, and database security.
+- **DevOps:** Git, GitHub Desktop, Git commands, collaboration, CI/CD, GitHub Actions, Docker, and deployment workflows.
 - **Cybersecurity projects:** Safe, authorized coding exercises that reinforce secure development.
 
-Learners can use these projects locally, then apply cloud concepts by deploying suitable applications and services through the provider branches.
+The DevOps track is part of the Code & Coffee curriculum and is organized into beginner, intermediate, and advanced routes. Start with the [Code & Coffee learning hub](CodeAndCoffee/README.md#devops-learning-track) for the complete progression. The lessons remain organized in the dedicated [DevOps folder](DevOps/README.md).
 
-## DevOps
-
-The [DevOps learning path](DevOps/README.md) introduces source control, collaboration, automation, CI/CD, containers, and deployment workflows in three progressive routes:
-
-| Level | Learning route | Main focus |
-| --- | --- | --- |
-| Easy | [Git + GitHub Desktop](DevOps/01-Easy-GitHub-Desktop/README.md) | Install Git and GitHub Desktop, clone repositories, edit files, commit, and push using a graphical interface. |
-| Medium | [Git Command Line](DevOps/02-Medium-Git-Commands/README.md) | Learn Git commands, branches, remotes, merges, and conflict resolution in a terminal. |
-| Hard | [Advanced DevOps Workflow](DevOps/03-Hard-DevOps-Workflow/README.md) | Build a professional workflow with pull requests, GitHub Actions, automated tests, Docker, deployment, and rollback concepts. |
-
-**Recommended progression:** Complete the Easy route first, then repeat the same workflow using Git commands in Medium. The Hard route combines those skills into an automated software delivery pipeline.
+Learners can use these projects locally, track changes with Git, automate testing and delivery, then apply cloud concepts by deploying suitable applications and services through the provider branches.
 
 ## Cloud Projects
 
